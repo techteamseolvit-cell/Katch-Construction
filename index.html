@@ -24,6 +24,41 @@
 #katch-landing .kc-footrow > a:last-child{grid-column:2;grid-row:2;justify-self:end;align-self:start;}
 @media(max-width:700px){#katch-landing .kc-stats{grid-template-columns:1fr;gap:12px;}#katch-landing .kc-trust{padding:24px 0;}#katch-landing .kc-stat,#katch-landing .kc-stat:last-child{padding:22px 20px;}#katch-landing .kc-footrow{grid-template-columns:minmax(0,1fr);gap:14px;}#katch-landing .kc-footrow img{width:105px;}#katch-landing .kc-footrow > a:last-child{grid-column:1;grid-row:3;justify-self:start;}}
 @media(prefers-reduced-motion:reduce){#katch-landing .kc-stat{transition:none;}#katch-landing .kc-stat:hover{transform:none;}}
+
+/* Footer: compensate for transparent padding in the original white logo. */
+#katch-landing .kc-footrow > a.kc-footer-logo {
+  display:block;
+  width:120px;
+  overflow:hidden;
+  justify-self:start;
+  margin:0;
+  padding:0;
+}
+#katch-landing .kc-footer-logo img {
+  display:block;
+  width:121.0654%;
+  max-width:none;
+  height:auto;
+  margin:0;
+  transform:translateX(-13.9%);
+}
+#katch-landing .kc-footer-credit {
+  margin-top:10px;
+  font-size:.8rem;
+  text-align:left;
+  color:#fff;
+}
+#katch-landing .kc-footer-credit a {
+  color:var(--kc-orange);
+  font-weight:700;
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+#katch-landing .kc-footer-credit a:hover {color:#fff;}
+@media(max-width:700px){
+  #katch-landing .kc-footrow > a.kc-footer-logo {width:105px;}
+  #katch-landing .kc-footer-logo img {width:121.0654%;max-width:none;}
+}
 </style>
 <div id="katch-landing" lang="en">
 <header class="kc-header"><div class="kc-wrap kc-navrow"><a class="kc-logo" href="#kc-top" aria-label="Katch Construction home"><img data-kc-logo="logo-original.webp" alt="Katch Construction" width="190" height="65"></a><nav class="kc-nav" id="kc-nav" aria-label="Landing navigation"><a href="#kc-services">Services</a><a href="#kc-gallery">Gallery</a><a href="#kc-process">Project planning</a><a href="#kc-about">About</a><a href="#kc-faq">FAQ</a></nav><a class="kc-btn" href="#kc-contact">Send a message <span aria-hidden="true">↗</span></a><button type="button" class="kc-menu" aria-expanded="false" aria-controls="kc-nav">Menu</button></div></header>
@@ -38,7 +73,7 @@
 <section class="kc-section kc-blue" aria-label="Client feedback"><div class="kc-wrap kc-quote kc-reveal"><p class="kc-kicker">Client feedback</p><div class="kc-quote-mark" aria-hidden="true">“</div><blockquote>Very good work, and fast. A lot of knowledge in the field, with results.</blockquote><p>Client feedback · Translated from Spanish</p></div></section>
 <section class="kc-section" id="kc-faq"><div class="kc-wrap kc-grid kc-faq"><div class="kc-reveal"><p class="kc-kicker">Frequently asked questions</p><h2>Know your framing partner.</h2><p>Have another question? Send us a message.</p><a class="kc-btn" href="#kc-contact">Get in touch ↗</a></div><div class="kc-reveal"><details open><summary>How much framing experience do you have?</summary><p>Katch Construction has 15 years of experience, with personnel who have up to 20 years of experience.</p></details><details><summary>What types of framing do you offer?</summary><p>Custom home framing and multifamily residential framing.</p></details><details><summary>Where do you work?</summary><p>Des Moines, Iowa. Contact us to discuss the location of your project.</p></details><details><summary>Do you offer workmanship coverage?</summary><p>Yes. Repairs related to our work are covered for up to one year after project completion.</p></details><details><summary>How can I discuss my project?</summary><p>Send a message with your project details or call (515) 918-1826.</p></details></div></div></section>
 <section class="kc-section kc-cta" id="kc-contact"><div class="kc-cta-bg" aria-hidden="true"><img data-kc-img="08-framing-crew" alt="" loading="lazy"></div><div class="kc-wrap kc-grid"><div class="kc-reveal"><p class="kc-kicker">Start a conversation</p><h2>Let's build something solid.</h2><p>Tell us about your custom home or multifamily framing project in Des Moines.</p><div class="kc-actions"><a class="kc-btn" href="tel:+15159181826">Call (515) 918-1826 ↗</a><a class="kc-btn kc-outline" href="mailto:jcjballeza@gmail.com">Email us ↗</a></div></div><div class="kc-crm kc-reveal"><h3>Send us a message</h3><p>Tell us about your project.</p><!-- CRM: replace the entire kc-crm-slot div below with your CRM embed code. --><div class="kc-crm-slot"><div><strong>Contact form</strong><p>Form integration pending. In the meantime, <a href="mailto:jcjballeza@gmail.com" style="text-decoration:underline">email us directly</a>.</p></div></div><!-- END CRM --></div></div></section>
-<footer class="kc-footer"><div class="kc-wrap"><div class="kc-footrow"><a href="#kc-top" aria-label="Back to top"><img data-kc-logo="logo-white.webp" alt="Katch Construction" loading="lazy"></a><div class="kc-contact"><span>Des Moines, Iowa</span><a href="tel:+15159181826">(515) 918-1826</a><a href="mailto:jcjballeza@gmail.com">jcjballeza@gmail.com</a></div><a href="#kc-top">Back to top ↑</a></div><div class="kc-legal">© <span data-kc-year>2026</span> Katch Construction. All rights reserved.</div></div></footer>
+<footer class="kc-footer"><div class="kc-wrap"><div class="kc-footrow"><a class="kc-footer-logo" href="#kc-top" aria-label="Back to top"><img data-kc-logo="logo-white.webp" alt="Katch Construction" loading="lazy"></a><div class="kc-contact"><span>Des Moines, Iowa</span><a href="tel:+15159181826">(515) 918-1826</a><a href="mailto:jcjballeza@gmail.com">jcjballeza@gmail.com</a></div><a href="#kc-top">Back to top ↑</a></div><div class="kc-legal">© <span data-kc-year>2026</span> Katch Construction. All rights reserved.</div><div class="kc-footer-credit">made with love by <a href="https://seolvit.com/" target="_blank" rel="noopener noreferrer">SEOLVIT</a></div></div></footer>
 <dialog class="kc-lightbox" aria-label="Enlarged framing image"><button class="kc-lightclose" type="button">Close ×</button><img alt=""><div class="kc-lightcaption"></div></dialog>
 </div>
 <script>
